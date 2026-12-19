@@ -20,10 +20,22 @@ const Navbar = () => {
   ];
 
   const serviceLinks = [
+    { name: "All", href: "#reception" },
+
     { name: "Bridal Makeup", href: "#bridal" },
     { name: "Engagement Makeup", href: "#engagement" },
     { name: "Party Makeup", href: "#party" },
     { name: "Reception Makeup", href: "#reception" },
+    { name: "Saree Drapping And Foolding", href: "#reception" },
+    { name: "HairStyle", href: "#reception" },
+    { name: "Water Proff Make Up", href: "#reception" },
+    { name: "HD MakeUp", href: "#reception" },
+    { name: "Baby Shower", href: "#reception" },
+
+
+
+
+
   ];
 
   return (
@@ -154,9 +166,8 @@ const Navbar = () => {
                       >
                         Services
 
-                        <span className={`text-[#D9A58F] transition-transform ${
-                          servicesOpen ? "rotate-180" : ""
-                        }`}>
+                        <span className={`text-[#D9A58F] transition-transform ${servicesOpen ? "rotate-180" : ""
+                          }`}>
                           ⌄
                         </span>
                       </button>

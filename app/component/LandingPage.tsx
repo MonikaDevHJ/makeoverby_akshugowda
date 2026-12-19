@@ -110,70 +110,70 @@ const HomePage = () => {
             </div>
 
             {/* RIGHT IMAGE */}
-           {/* Image Section */}
-<div className="relative w-full max-w-[520px] mx-auto lg:ml-auto py-6">
+            {/* Image Section */}
+            <div className="relative w-full max-w-[520px] mx-auto lg:ml-auto py-6">
 
-  {/* Soft Background */}
-  <div className="absolute inset-4 bg-[#D9A58F]/10 rounded-[35px]" />
+              {/* Soft Background */}
+              <div className="absolute inset-4 bg-[#D9A58F]/10 rounded-[35px]" />
 
-  {/* Main Image */}
-  <div className="relative z-10 overflow-hidden rounded-[28px]
+              {/* Main Image */}
+              <div className="relative z-10 overflow-hidden rounded-[28px]
     bg-[#17100E] h-[430px] sm:h-[540px] lg:h-[590px]
     shadow-xl">
 
-    <Image
-      src={img1}
-      alt="Makeover by Akshugowda makeup artistry"
-      fill
-      priority
-      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 80vw, 520px"
-      className="object-cover object-center"
-    />
+                <Image
+                  src={img1}
+                  alt="Makeover by Akshugowda makeup artistry"
+                  fill
+                  priority
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 80vw, 520px"
+                  className="object-cover object-center"
+                />
 
-    {/* Subtle Bottom Gradient */}
-    <div className="absolute inset-0 bg-gradient-to-t
+                {/* Subtle Bottom Gradient */}
+                <div className="absolute inset-0 bg-gradient-to-t
       from-black/65 via-transparent to-transparent" />
 
-    {/* Image Caption */}
-    <div className="absolute bottom-0 left-0 w-full p-6 sm:p-8">
+                {/* Image Caption */}
+                <div className="absolute bottom-0 left-0 w-full p-6 sm:p-8">
 
-      <p className="text-[#E6BBA7] text-xs uppercase
+                  <p className="text-[#E6BBA7] text-xs uppercase
         tracking-[0.25em] mb-2">
-        Makeover by Akshugowda
-      </p>
+                    Makeover by Akshugowda
+                  </p>
 
-      <h3 className="text-white text-3xl sm:text-4xl font-serif">
-        Feel Beautiful.
-        <br />
-        Be Confident.
-      </h3>
+                  <h3 className="text-white text-3xl sm:text-4xl font-serif">
+                    Feel Beautiful.
+                    <br />
+                    Be Confident.
+                  </h3>
 
-    </div>
-  </div>
+                </div>
+              </div>
 
-  {/* Appointment Label */}
-  <div className="relative z-20 flex items-center gap-3
+              {/* Appointment Label */}
+              <div className="relative z-20 flex items-center gap-3
     bg-[#17100E] border border-[#49372F]
     rounded-2xl p-4 sm:p-5
     w-[85%] mx-auto -mt-7 shadow-lg">
 
-    <div className="w-11 h-11 rounded-full bg-[#D9A58F]/15
+                <div className="w-11 h-11 rounded-full bg-[#D9A58F]/15
       flex items-center justify-center text-[#D9A58F] text-xl">
-      ✨
-    </div>
+                  ✨
+                </div>
 
-    <div>
-      <p className="text-[#E8DDD7] text-sm font-medium">
-        Your Beauty, Our Priority
-      </p>
-      <p className="text-[#9D918B] text-xs mt-1">
-        Let's create your perfect look.
-      </p>
-    </div>
+                <div>
+                  <p className="text-[#E8DDD7] text-sm font-medium">
+                    Your Beauty, Our Priority
+                  </p>
+                  <p className="text-[#9D918B] text-xs mt-1">
+                    Let's create your perfect look.
+                  </p>
+                </div>
 
-  </div>
+              </div>
 
-</div>
+            </div>
           </div>
 
         </div>
