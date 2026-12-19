@@ -110,48 +110,70 @@ const HomePage = () => {
             </div>
 
             {/* RIGHT IMAGE */}
-            <div className="relative max-w-[520px] w-full mx-auto lg:ml-auto">
+           {/* Image Section */}
+<div className="relative w-full max-w-[520px] mx-auto lg:ml-auto py-6">
 
-              {/* Decorative Border */}
-              <div className="absolute top-[-18px] right-[-15px] w-[75%] h-[85%] border border-[#D9A58F]/60 rounded-t-full" />
+  {/* Soft Background */}
+  <div className="absolute inset-4 bg-[#D9A58F]/10 rounded-[35px]" />
 
-              {/* Image Container */}
-              <div className="relative z-10 h-[420px] sm:h-[550px] lg:h-[600px] overflow-hidden rounded-t-full border border-[#49372F] bg-[#17100E]">
+  {/* Main Image */}
+  <div className="relative z-10 overflow-hidden rounded-[28px]
+    bg-[#17100E] h-[430px] sm:h-[540px] lg:h-[590px]
+    shadow-xl">
 
-                <Image
-                  src={img1}
-                  alt="Makeover by Akshugowda - Professional Makeup Artist"
-                  fill
-                  priority
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 80vw, 520px"
-                  className="object-cover object-center"
-                />
+    <Image
+      src={img1}
+      alt="Makeover by Akshugowda makeup artistry"
+      fill
+      priority
+      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 80vw, 520px"
+      className="object-cover object-center"
+    />
 
-                {/* Image Overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
+    {/* Subtle Bottom Gradient */}
+    <div className="absolute inset-0 bg-gradient-to-t
+      from-black/65 via-transparent to-transparent" />
 
-              </div>
+    {/* Image Caption */}
+    <div className="absolute bottom-0 left-0 w-full p-6 sm:p-8">
 
-              {/* Floating Decoration */}
-              <div className="absolute z-20 bottom-8 -left-3 sm:-left-10 bg-[#17100E] border border-[#D9A58F]/50 rounded-2xl px-5 py-4 shadow-xl">
+      <p className="text-[#E6BBA7] text-xs uppercase
+        tracking-[0.25em] mb-2">
+        Makeover by Akshugowda
+      </p>
 
-                <p className="text-[#D9A58F] font-serif text-lg">
-                  Your Special Day
-                </p>
+      <h3 className="text-white text-3xl sm:text-4xl font-serif">
+        Feel Beautiful.
+        <br />
+        Be Confident.
+      </h3>
 
-                <p className="text-[#BBAFA9] text-xs mt-1 tracking-wider">
-                  Your Beauty, Our Artistry
-                </p>
+    </div>
+  </div>
 
-              </div>
+  {/* Appointment Label */}
+  <div className="relative z-20 flex items-center gap-3
+    bg-[#17100E] border border-[#49372F]
+    rounded-2xl p-4 sm:p-5
+    w-[85%] mx-auto -mt-7 shadow-lg">
 
-              {/* Sparkle Decoration */}
-              <span className="absolute top-10 -right-3 sm:-right-5 text-[#D9A58F] text-4xl">
-                ✧
-              </span>
+    <div className="w-11 h-11 rounded-full bg-[#D9A58F]/15
+      flex items-center justify-center text-[#D9A58F] text-xl">
+      ✨
+    </div>
 
-            </div>
+    <div>
+      <p className="text-[#E8DDD7] text-sm font-medium">
+        Your Beauty, Our Priority
+      </p>
+      <p className="text-[#9D918B] text-xs mt-1">
+        Let's create your perfect look.
+      </p>
+    </div>
 
+  </div>
+
+</div>
           </div>
 
         </div>
