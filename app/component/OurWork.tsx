@@ -9,13 +9,13 @@ import Reception1 from "../../public/Reception.jpeg";
 import HairStyle1 from "../../public/HairStyle.jpeg";
 import HD1 from "../../public/HD.jpeg";
 import Saree1 from "../../public/SarreDrapping.jpeg";
-import BabyShower1 from "../../public/BabyShower.jpeg";
+import BabyShower from "../../public/BabyShower.jpeg";
 
 const categories = [
   "All Work",
   "Bridal",
   "Reception",
-  "Baby Shower",
+  "BabyShower",
   "HD Makeup",
   "Hairstyle",
   "Saree Draping",
@@ -27,7 +27,7 @@ const works = [
   { title: "Beautiful Hairstyle", category: "Hairstyle", image: HairStyle1 },
   { title: "HD Makeup Look", category: "HD Makeup", image: HD1 },
   { title: "Traditional Saree Draping", category: "Saree Draping", image: Saree1 },
-  { title: "Baby Shower Look", category: "Party Makeup", image: BabyShower1 },
+  { title: "Baby Shower Look", category: "BabyShower", image: BabyShower },
 ];
 
 const OurWork = () => {
